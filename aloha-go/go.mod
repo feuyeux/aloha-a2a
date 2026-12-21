@@ -1,11 +1,11 @@
 module github.com/aloha/a2a-go
 
-go 1.26.11
+go 1.26.12
 
 require (
 	github.com/a2aproject/a2a-go v0.3.15
 	github.com/google/uuid v1.6.0
-	github.com/ollama/ollama v0.40.22
+	github.com/ollama/ollama v0.40.24
 	google.golang.org/grpc v1.86.0
 )
 
@@ -16,8 +16,8 @@ require (
 	github.com/mailru/easyjson v0.7.7 // indirect
 	github.com/rogpeppe/go-internal v1.8.0 // indirect
 	github.com/wk8/go-ordered-map/v2 v2.1.8 // indirect
-	golang.org/x/crypto v0.59.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/crypto v0.60.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
