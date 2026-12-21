@@ -30,7 +30,7 @@
         <!-- Other dependencies -->
         <grpc.version>1.86.0</grpc.version>
         <protobuf.version>4.37.0</protobuf.version>
-        <jackson.version>2.23.0</jackson.version>
+        <jackson.version>2.23.1</jackson.version>
     </properties>
 
     <dependencyManagement>
