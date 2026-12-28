@@ -5,7 +5,7 @@ go 1.26.12
 require (
 	github.com/a2aproject/a2a-go v0.3.15
 	github.com/google/uuid v1.6.0
-	github.com/ollama/ollama v0.40.24
+	github.com/ollama/ollama v0.40.26
 	google.golang.org/grpc v1.86.0
 )
 
